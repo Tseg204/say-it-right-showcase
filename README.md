@@ -30,14 +30,24 @@ Dictionaries show IPA symbols most people can't read, and many only give one acc
 
 **Sound pairs.** 12 sets of words that differ by one sound, like sheep / ship or light / right. Listen to the pairs, then take a short quiz.
 
-**Word lists.** Words that are often said wrong (with a tip on what to listen for), silent letters (knife, island), and words with one spelling and two sounds (read, record).
+**Three word lists**, each with both accents a tap away:
+
+- **Often said wrong.** 40 words people often get wrong, like recipe and Wednesday, each with a short tip on what to listen for.
+- **Silent letters.** 63 words like knife, wrist and island, grouped by the silent letter. The letter you don't say is greyed out.
+- **Same spelling, two sounds.** 78 words that change their sound with their meaning, like read, record and address. Each one shows both meanings, like address the noun (where you live) and the verb (to speak to).
 
 **Saved and recent words**, light and dark mode, and support for larger text.
 
 <p align="center">
-  <img src="screenshots/09-pair-set-light.png" width="250" alt="Sound pairs set ee or i: sheep and ship, feet and fit">
-  &nbsp;
   <img src="screenshots/05-often-wrong-light.png" width="250" alt="Often said wrong list with a tip for each word">
+  &nbsp;
+  <img src="screenshots/13-silent-letters-light.png" width="250" alt="Silent letters list: knife, knee, know, with the silent k greyed out">
+  &nbsp;
+  <img src="screenshots/14-same-spelling-light.png" width="250" alt="Same spelling, two sounds list: address as a noun and a verb">
+</p>
+
+<p align="center">
+  <img src="screenshots/09-pair-set-light.png" width="250" alt="Sound pairs set ee or i: sheep and ship, feet and fit">
   &nbsp;
   <img src="screenshots/12-studio-voices-light.png" width="250" alt="Studio voices screen, marked Preview">
 </p>
