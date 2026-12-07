@@ -9,9 +9,9 @@ You type a word, tap play, and hear both accents. That's the core. Around it are
 <p align="center">
   <img src="screenshots/01-home-light.png" width="250" alt="Home: word of the day with British and American play buttons">
   &nbsp;
-  <img src="screenshots/02-word-tomato-light.png" width="250" alt="Word page for tomato: a British and an American studio recording, and an example sentence">
+  <img src="screenshots/02-word-tomato-light.png" width="250" alt="Word page for tomato: a British and an American studio recording, an example sentence, and What does it mean?">
   &nbsp;
-  <img src="screenshots/07-accent-result-light.png" width="250" alt="Accent game: after a guess, the app plays both accents side by side">
+  <img src="screenshots/15-dictionary-light.png" width="250" alt="What does it mean? opens the iPhone's own dictionary for tomato">
 </p>
 
 ## Why
@@ -23,6 +23,8 @@ Dictionaries show IPA symbols most people can't read, and many only give one acc
 **Look up any word.** About 126,000 words. Search is forgiving: "tomatoe" or "cant" still finds the right word.
 
 **Hear it in both accents.** The 15,000 most used words play as natural studio recordings. Rarer words use the iPhone's own voice. Each word also has an example sentence you can play in both accents.
+
+**What does it mean?** One tap opens the iPhone's own dictionary for the word, so you can check the meaning without leaving the app. It uses the dictionary already on the iPhone, so it works offline and adds nothing to the app's size.
 
 **Word of the day.** A new word each day, picked from words that really sound different in the US and the UK.
 
@@ -47,6 +49,8 @@ Dictionaries show IPA symbols most people can't read, and many only give one acc
 </p>
 
 <p align="center">
+  <img src="screenshots/07-accent-result-light.png" width="250" alt="Accent game: after a guess, the app plays both accents side by side">
+  &nbsp;
   <img src="screenshots/09-pair-set-light.png" width="250" alt="Sound pairs set ee or i: sheep and ship, feet and fit">
   &nbsp;
   <img src="screenshots/12-studio-voices-light.png" width="250" alt="Studio voices screen, marked Preview">
@@ -83,6 +87,7 @@ The **Studio voices** screen in Settings is a preview. It shows the extra voice 
 - **SwiftUI**, iOS 18+, Swift 6. No third-party packages.
 - **Offline data:** a 126,000-word dictionary with US and UK pronunciations, built by small Python scripts from open sources (see below).
 - **Audio:** about 30,000 studio clips (British and American), packed into the app at about 190 MB, under the size where Apple asks for Wi-Fi. Words without a clip use `AVSpeechSynthesizer`, preferring the iPhone's higher-quality voices.
+- **Meanings:** the iPhone's built-in dictionary (`UIReferenceLibraryViewController`). The row only shows when the phone has a definition for the word.
 - **Fast start:** the app opens with a small word list, so Home shows at once, and loads the full dictionary right behind it.
 - **Tests:** about 100 unit tests (Swift Testing). For example, they check that every word in a list has both recordings and that the game never shows a word without a clip.
 
